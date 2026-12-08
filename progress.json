@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:47:42.081Z",
+  "generated_at": "2026-12-08T21:47:45.322Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -13,6 +13,58 @@
       "last_pushed_at": "2026-12-07T22:06:55.418Z",
       "language": "python",
       "lines": 3
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-08T20:22:43.391Z",
+      "last_pushed_at": "2026-12-08T20:22:43.391Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-12-08T20:30:14.938Z",
+      "last_pushed_at": "2026-12-08T20:30:14.938Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2026-12-08T20:50:59.912Z",
+      "last_pushed_at": "2026-12-08T20:50:59.912Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:average-speed": {
+      "kind": "intuition",
+      "id": "average-speed",
+      "title": "Average speed",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-speed",
+      "path": "intuition/average-speed-average-speed",
+      "first_solved_at": "2026-12-08T21:39:31.885Z",
+      "last_pushed_at": "2026-12-08T21:39:31.885Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
