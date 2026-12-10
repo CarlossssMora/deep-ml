@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:18:35.520Z",
+  "generated_at": "2026-12-10T03:27:31.359Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -156,6 +156,19 @@
       "last_pushed_at": "2026-12-10T03:18:34.649Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-10T03:27:30.701Z",
+      "last_pushed_at": "2026-12-10T03:27:30.701Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
