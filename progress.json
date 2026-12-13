@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:56:13.542Z",
+  "generated_at": "2026-12-13T20:01:40.409Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -469,6 +469,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-13T19:56:16.354Z",
       "last_pushed_at": "2026-12-13T19:56:16.354Z"
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-12-13T20:01:42.740Z",
+      "last_pushed_at": "2026-12-13T20:01:42.740Z"
     }
   }
 }
