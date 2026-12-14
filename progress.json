@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:26:15.904Z",
+  "generated_at": "2026-12-14T18:28:16.066Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -591,6 +591,19 @@
       "last_pushed_at": "2026-12-13T23:26:15.074Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:309": {
+      "kind": "problem",
+      "id": "309",
+      "title": "Product Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/309",
+      "path": "problems/0309-product-rule-for-derivatives",
+      "first_solved_at": "2026-12-14T18:28:15.743Z",
+      "last_pushed_at": "2026-12-14T18:28:15.743Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
