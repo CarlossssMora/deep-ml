@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 14 problems · 0 labs · 12 math · 29 intuition
+**56** solved · 14 problems · 0 labs · 12 math · 30 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-08 | [solution](intuition/average-growth-average-growth) |
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-08 | [solution](intuition/running-average-average-on-the-go) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-08 | [solution](intuition/average-speed-average-speed) |
+| [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-17 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-11 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-10 | [solution](intuition/move-together-do-they-move-together) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-10 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
