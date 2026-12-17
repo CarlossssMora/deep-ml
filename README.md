@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 14 problems · 0 labs · 12 math · 31 intuition
+**58** solved · 14 problems · 0 labs · 12 math · 32 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-09 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-15 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-10 | [solution](intuition/invent-the-score-invent-the-score) |
+| [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-17 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-11 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-10 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-09 | [solution](intuition/odd-one-out-odd-one-out) |
