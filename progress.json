@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:12:42.501Z",
+  "generated_at": "2026-12-17T21:16:15.442Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -669,6 +669,17 @@
       "last_pushed_at": "2026-12-17T21:12:42.602Z",
       "language": "python",
       "lines": 26
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-12-17T21:16:15.567Z",
+      "last_pushed_at": "2026-12-17T21:16:15.567Z"
     }
   }
 }
