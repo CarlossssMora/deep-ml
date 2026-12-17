@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 14 problems · 0 labs · 12 math · 30 intuition
+**57** solved · 14 problems · 0 labs · 12 math · 31 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-11 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-10 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-09 | [solution](intuition/odd-one-out-odd-one-out) |
+| [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-17 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-10 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-10 | [solution](intuition/shared-interests-shared-interests) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-08 | [solution](intuition/the-billionaire-the-billionaire) |
