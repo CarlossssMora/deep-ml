@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 16 problems · 0 labs · 13 math · 32 intuition
+**62** solved · 16 problems · 0 labs · 13 math · 33 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-10 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-13 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-10 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-20 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-11 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-08 | [solution](intuition/who-did-better-who-did-better) |
 
