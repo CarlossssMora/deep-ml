@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:45:41.434Z",
+  "generated_at": "2026-12-21T00:44:03.743Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -780,6 +780,19 @@
       "last_pushed_at": "2026-12-20T23:45:51.947Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:how-many-heads": {
+      "kind": "intuition",
+      "id": "how-many-heads",
+      "title": "How many heads?",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/how-many-heads",
+      "path": "intuition/how-many-heads-how-many-heads",
+      "first_solved_at": "2026-12-21T00:44:14.623Z",
+      "last_pushed_at": "2026-12-21T00:44:14.623Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
