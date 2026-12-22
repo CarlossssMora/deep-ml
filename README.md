@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 18 problems · 0 labs · 14 math · 34 intuition
+**67** solved · 18 problems · 0 labs · 15 math · 34 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-12 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-13 | [solution](math/0002-multivariate-calculus) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-13 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
+| [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-22 | [solution](math/0013-solving-linear-systems) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-13 | [solution](math/0008-vector-norms-and-linear-independence) |
 
 ## Intuition
