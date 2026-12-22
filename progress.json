@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:22:08.281Z",
+  "generated_at": "2026-12-22T01:34:56.037Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -804,6 +804,19 @@
       "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
       "first_solved_at": "2026-12-22T01:22:05.495Z",
       "last_pushed_at": "2026-12-22T01:22:05.495Z"
+    },
+    "problem:184": {
+      "kind": "problem",
+      "id": "184",
+      "title": "Empirical Probability Mass Function (PMF)",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/184",
+      "path": "problems/0184-empirical-probability-mass-function-pmf",
+      "first_solved_at": "2026-12-22T01:34:52.989Z",
+      "last_pushed_at": "2026-12-22T01:34:52.989Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
