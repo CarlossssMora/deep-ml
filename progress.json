@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:20:55.739Z",
+  "generated_at": "2026-12-31T20:40:54.736Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -1121,6 +1121,19 @@
       "last_pushed_at": "2026-12-31T20:20:59.457Z",
       "language": "sql",
       "lines": 5
+    },
+    "problem:2217": {
+      "kind": "problem",
+      "id": "2217",
+      "title": "Filter Rows with WHERE, Then Groups with HAVING",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2217",
+      "path": "problems/2217-filter-rows-with-where-then-groups-with-having",
+      "first_solved_at": "2026-12-31T20:40:57.922Z",
+      "last_pushed_at": "2026-12-31T20:40:57.922Z",
+      "language": "sql",
+      "lines": 8
     }
   }
 }
