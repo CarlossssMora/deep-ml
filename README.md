@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**90** solved · 37 problems · 0 labs · 18 math · 35 intuition
+**91** solved · 38 problems · 0 labs · 18 math · 35 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-12-20 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-30 | [solution](problems/1103-filter-rows-with-where) |
 | [Filter Rows with WHERE, Then Groups with HAVING](https://www.deep-ml.com/problems/2217) | easy | 2026-12-31 | [solution](problems/2217-filter-rows-with-where-then-groups-with-having) |
+| [Find Duplicate Signups on a Composite Key](https://www.deep-ml.com/problems/2218) | easy | 2026-12-31 | [solution](problems/2218-find-duplicate-signups-on-a-composite-key) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-12-14 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-29 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 | [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-12-17 | [solution](problems/0015-linear-regression-using-gradient-descent) |
