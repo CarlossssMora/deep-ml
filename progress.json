@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:51:37.776Z",
+  "generated_at": "2026-12-31T20:01:19.898Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -1080,6 +1080,19 @@
       "path": "problems/1109-your-first-join",
       "first_solved_at": "2026-12-31T19:51:39.011Z",
       "last_pushed_at": "2026-12-31T19:51:39.011Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:2332": {
+      "kind": "problem",
+      "id": "2332",
+      "title": "Your First Subquery: Compare Each Row with an Overall Figure",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2332",
+      "path": "problems/2332-your-first-subquery-compare-each-row-with-an-overall-figure",
+      "first_solved_at": "2026-12-31T20:01:22.756Z",
+      "last_pushed_at": "2026-12-31T20:01:22.756Z",
       "language": "sql",
       "lines": 4
     }
