@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:01:19.898Z",
+  "generated_at": "2026-12-31T20:07:59.860Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -1095,6 +1095,19 @@
       "last_pushed_at": "2026-12-31T20:01:22.756Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1110": {
+      "kind": "problem",
+      "id": "1110",
+      "title": "Nth-Highest Salary with Ties and NULL",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1110",
+      "path": "problems/1110-nth-highest-salary-with-ties-and-null",
+      "first_solved_at": "2026-12-31T20:08:03.746Z",
+      "last_pushed_at": "2026-12-31T20:08:03.746Z",
+      "language": "sql",
+      "lines": 8
     }
   }
 }
