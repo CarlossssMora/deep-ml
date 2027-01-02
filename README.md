@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**91** solved · 38 problems · 0 labs · 18 math · 35 intuition
+**92** solved · 39 problems · 0 labs · 18 math · 35 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-22 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-29 | [solution](problems/0331-check-linear-independence-of-vectors) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-30 | [solution](problems/1107-count-rows-per-group) |
+| [COUNT(*), COUNT(column) and COALESCE on Missing Values](https://www.deep-ml.com/problems/2219) | easy | 2027-01-02 | [solution](problems/2219-count-count-column-and-coalesce-on-missing-values) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-12-31 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-13 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-20 | [solution](problems/0078-descriptive-statistics-calculator) |
